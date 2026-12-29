@@ -1,0 +1,146 @@
+{
+  "ambientocclusion": true,
+  "textures": {
+    "suite_face": "waterbucket_liminal:block/suite_face",
+    "trim": "waterbucket_liminal:block/trim",
+    "particle": "waterbucket_liminal:block/trim"
+  },
+  "elements": [
+    {
+      "from": [
+        1.1,
+        8.5,
+        0
+      ],
+      "to": [
+        14.9,
+        13.9,
+        0.65
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            13.8,
+            5.4
+          ]
+        },
+        "south": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            13.8,
+            5.4
+          ]
+        },
+        "east": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            0.65,
+            5.4
+          ]
+        },
+        "west": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            0.65,
+            5.4
+          ]
+        },
+        "up": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            13.8,
+            0.65
+          ]
+        },
+        "down": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            13.8,
+            0.65
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        1.5,
+        8.9,
+        0.65
+      ],
+      "to": [
+        14.5,
+        13.5,
+        0.88
+      ],
+      "faces": {
+        "north": {
+          "texture": "#suite_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#suite_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#suite_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#suite_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#suite_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#suite_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

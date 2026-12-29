@@ -1,0 +1,17 @@
+name: Bug report
+description: Report a reproducible gameplay, rendering or build problem
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version and environment
+      description: Include the Liminal commit or version, Minecraft and Fabric versions, and whether you used single-player or a dedicated server.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and observed behavior
+      description: Include expected behavior and the seed and depth when relevant. Remove private details from logs and screenshots.
+    validations:
+      required: true

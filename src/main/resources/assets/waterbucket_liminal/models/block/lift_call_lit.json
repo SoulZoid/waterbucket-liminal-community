@@ -1,0 +1,6 @@
+{
+  "parent": "waterbucket_liminal:block/lift_call",
+  "textures": {
+    "lamp": "waterbucket_liminal:block/lift_indicator"
+  }
+}

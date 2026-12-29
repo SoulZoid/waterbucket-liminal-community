@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "waterbucket_liminal:block/door_leaf_upper"
+    },
+    "facing=east": {
+      "model": "waterbucket_liminal:block/door_leaf_upper",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "waterbucket_liminal:block/door_leaf_upper",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "waterbucket_liminal:block/door_leaf_upper",
+      "y": 270
+    }
+  }
+}

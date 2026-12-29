@@ -1,0 +1,257 @@
+plugins {
+    id 'fabric-loom' version '1.14.10'
+}
+group = 'dev.waterbucket'
+version = mod_version
+repositories {
+    mavenCentral()
+    maven {
+        url = 'https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/'
+        content { includeGroup 'software.bernie.geckolib' }
+    }
+}
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        waterbucket_liminal {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+    runs {
+        server {
+            runDir 'run/server'
+            if (providers.gradleProperty('liminalFoundry').isPresent()) {
+                runDir project.relativePath(file(providers.gradleProperty('liminalFoundry').get()))
+                property 'waterbucket_liminal.foundry', 'true'
+                property 'waterbucket_liminal.trace_director', 'true'
+                if (providers.gradleProperty('kitTestTransferTicks').isPresent()) {
+                    property 'waterbucket_liminal.transfer_ticks', providers.gradleProperty('kitTestTransferTicks').get()
+                }
+            }
+            vmArgs '-Xms512m', '-Xmx1536m', '-XX:ActiveProcessorCount=2'
+        }
+        client { runDir 'run/client' }
+    }
+}
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_version}"
+    modImplementation "software.bernie.geckolib:geckolib-fabric-${minecraft_version}:${geckolib_version}"
+    testImplementation platform('org.junit:junit-bom:5.13.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+tasks.withType(JavaCompile).configureEach { options.release = 21 }
+if (providers.gradleProperty('liminalFoundry').isPresent()) {
+    tasks.named('runServer', JavaExec) {
+        standardInput = System.in
+    }
+}
+if (providers.gradleProperty("radioPreview").isPresent()) {
+    def radioAssets = layout.buildDirectory.dir("radio-preview")
+    tasks.register("generateRadioPreview", Exec) {
+        inputs.file("tools/field_models.py")
+        inputs.file("src/main/resources/assets/waterbucket_liminal/models/item/field_dressing.json")
+        outputs.dir(radioAssets)
+        commandLine "python3", "tools/field_models.py", "--radio-preview"
+    }
+    sourceSets.main.resources.srcDir(radioAssets)
+    tasks.named("processResources") { dependsOn "generateRadioPreview" }
+}
+def meridianResources = providers.gradleProperty('meridianResources')
+if (meridianResources.isPresent()) {
+    def generatedMeridian = file(meridianResources.get())
+    sourceSets.main.resources.exclude { details ->
+        details.path == 'data/waterbucket_liminal/foundation/catalog.json'
+                && details.file.toPath().startsWith(file('src/main/resources').toPath())
+    }
+    sourceSets.main.resources.srcDir(generatedMeridian)
+}
+
+tasks.named('processResources') {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand(version: project.version) }
+}
+tasks.named('test') {
+    useJUnitPlatform()
+    if (providers.gradleProperty('expeditionSweep').isPresent()) {
+        systemProperty 'waterbucket_liminal.expedition_sweep', 'true'
+    }
+}
+
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = 'waterbucket_liminal_test'
+    }
+}
+def verificationDir = providers.gradleProperty('liminalVerificationDir').map { file(it) }
+def gameTestDir = verificationDir.map { new File(it, 'server') }
+def clientTestDir = verificationDir.map { new File(it, 'client') }
+
+loom.runs.named('gameTest') {
+    if (gameTestDir.isPresent()) runDir project.relativePath(gameTestDir.get())
+    programArgs '--world', 'liminal-game-tests'
+    vmArgs '-Xms256m', '-Xmx1024m', '-XX:ActiveProcessorCount=2'
+    property 'fabric-api.gametest.report-file', layout.buildDirectory.file('liminal-gametest.xml').get().asFile.absolutePath
+}
+// GameTest uses a disposable world. Keep previous failure logs, but never
+// carry previous test expeditions into a new run.
+tasks.named('runGameTest') {
+    doFirst {
+        def root = gameTestDir.getOrElse(layout.buildDirectory.dir('run/gameTest').get().asFile)
+        delete new File(root, 'liminal-game-tests')
+    }
+}
+loom.runs.named('clientGameTest') {
+    if (providers.gradleProperty("opticsReview").isPresent()) {
+        property "waterbucket_liminal.flashlight_optics_tour", "true"
+        property "fabric.client.gametest.disableNetworkSynchronizer"
+    }
+    if (providers.gradleProperty('officeFeedSeed').isPresent()) {
+        if (providers.gradleProperty('reviewRooms').isPresent()) {
+            if (providers.gradleProperty('officeAcceptance').isPresent()) throw new GradleException('Room review uses diagnostic positioning')
+            property 'waterbucket_liminal.review_rooms', 'true'
+            property 'waterbucket_liminal.review_family', providers.gradleProperty('reviewRooms').get()
+            property 'fabric.client.gametest.disableNetworkSynchronizer'
+        } else property 'waterbucket_liminal.refined_lift_tour', 'true'
+        if (providers.gradleProperty('dispatchRoute').isPresent()) property 'waterbucket_liminal.dispatch_route', providers.gradleProperty('dispatchRoute').get()
+        property 'waterbucket_liminal.commercial_office_seed', providers.gradleProperty('officeFeedSeed').get()
+        if (providers.gradleProperty('officeAcceptance').isPresent()) {
+            property 'waterbucket_liminal.office_acceptance', 'true'
+            // Integrated chunk retries send packets outside Fabric GameTest's synchronization barrier.
+            property 'fabric.client.gametest.disableNetworkSynchronizer'
+            if (providers.gradleProperty('architectureWalk').isPresent()) property 'waterbucket_liminal.architecture_walk', 'true'
+            if (providers.gradleProperty('doorWalk').isPresent()) property 'waterbucket_liminal.door_walk', 'true'
+            if (providers.gradleProperty('encounterWalk').isPresent()) {
+                property 'waterbucket_liminal.encounter_walk', 'true'
+            }
+        } else {
+            property 'waterbucket_liminal.threat_interval', '0'
+        }
+        property 'waterbucket_liminal.trace_director', 'true'
+    }
+    if (clientTestDir.isPresent()) runDir project.relativePath(clientTestDir.get())
+    if (providers.gradleProperty('liminalFoundryTour').isPresent()) {
+        property 'waterbucket_liminal.foundry', 'true'
+        property 'waterbucket_liminal.foundry_tour', providers.gradleProperty('liminalFoundryTour').get()
+        property 'waterbucket_liminal.foundry_seed', providers.gradleProperty('liminalFoundrySeed').getOrElse('719')
+        property 'waterbucket_liminal.threat_interval', '0'
+    }
+    vmArgs '-Xms256m', '-Xmx1024m', '-XX:ActiveProcessorCount=2'
+    if (providers.gradleProperty('liminalFoundationTour').isPresent()) {
+        property 'waterbucket_liminal.foundation_lab', 'true'
+        property 'waterbucket_liminal.foundation_tour', 'true'
+    }
+    if (providers.gradleProperty('liminalVisualTour').isPresent()) {
+        property 'waterbucket_liminal.visual_tour', 'true'
+    }
+    if (providers.gradleProperty('liminalFlashlightTour').isPresent()) {
+        runDir 'build/run/liminalFlashlight'
+        property 'waterbucket_liminal.viewmodel_tour', 'true'
+        property 'waterbucket_liminal.flashlight_tour', 'true'
+    } else if (providers.gradleProperty('liminalViewmodelTour').isPresent()) {
+        runDir 'build/run/liminalViewmodel'
+        property 'waterbucket_liminal.viewmodel_tour', 'true'
+        if (providers.gradleProperty('liminalViewmodelEmpty').isPresent()) {
+            property 'waterbucket_liminal.viewmodel_empty', 'true'
+        }
+    }
+    if (providers.gradleProperty('liminalBenchmarkTour').isPresent()) {
+        property 'waterbucket_liminal.benchmark_tour', 'true'
+    }
+    if (providers.gradleProperty('liminalProceduralTour').isPresent()) {
+        property 'waterbucket_liminal.procedural_tour', 'true'
+    }
+    if (providers.gradleProperty('liminalFlashlightMotion').isPresent()) {
+        runDir 'build/run/liminalFlashlightMotion'
+        property 'waterbucket_liminal.office_tour', 'true'
+        property 'waterbucket_liminal.flashlight_motion', 'true'
+    } else if (providers.gradleProperty('liminalOfficeTour').isPresent()) {
+        runDir 'build/run/liminalOffice'
+        property 'waterbucket_liminal.office_tour', 'true'
+    }
+    if (providers.gradleProperty('liminalEquipmentTour').isPresent()) {
+        property 'waterbucket_liminal.equipment_tour', 'true'
+    }
+    if (providers.gradleProperty('liminalF2Tour').isPresent()) {
+        property 'waterbucket_liminal.f2_tour', 'true'
+        if (providers.gradleProperty('liminalLegacyCaptureProbe').isPresent()) {
+            property 'waterbucket_liminal.legacy_capture_probe', 'true'
+        }
+    }
+    if (providers.gradleProperty('liminalHorrorTour').isPresent()) {
+        property 'waterbucket_liminal.horror_tour', 'true'
+    }
+    def groupRole = providers.gradleProperty('liminalGroupRole').orNull
+    if (groupRole != null) {
+        if (!(groupRole in ['Leader', 'Guest'])) throw new GradleException('Use Leader or Guest for liminalGroupRole')
+        if (providers.gradleProperty("kitTour").isPresent()) {
+            property "waterbucket_liminal.physical_tour", providers.gradleProperty("kitTour").get()
+            runDir project.relativePath(new File(providers.gradleProperty("kitTour").get(), groupRole))
+        } else {
+            runDir "build/run/liminalGroup${groupRole}"
+        }
+        programArgs '--username', "Liminal${groupRole}"
+        property 'waterbucket_liminal.group_role', groupRole
+        if (providers.gradleProperty('liminalFoundryMultiplayer').isPresent()) {
+            property 'waterbucket_liminal.foundry_multiplayer', 'true'
+        }
+        if (providers.gradleProperty('liminalDirectorLiftSmoke').isPresent()) {
+            property 'waterbucket_liminal.director_lift_smoke', 'true'
+        }
+        if (providers.gradleProperty('liminalOfficeGroup').isPresent()) {
+            property 'waterbucket_liminal.office_group', 'true'
+            if (providers.gradleProperty('liminalDisconnectDuringLift').isPresent()) {
+                property 'waterbucket_liminal.disconnect_during_lift', 'true'
+            }
+        }
+    }
+    def smokeAddress = providers.gradleProperty('liminalSmokeAddress').orNull
+    if (smokeAddress != null) {
+        property 'waterbucket_liminal.smoke_address', smokeAddress
+        property 'fabric.client.gametest.disableNetworkSynchronizer'
+    }
+}
+
+if (providers.gradleProperty('liminalOfficeTour').isPresent()) {
+    tasks.named('runClientGameTest') {
+        doFirst {
+            def testDir = layout.buildDirectory.dir('run/liminalOffice').get().asFile
+            testDir.mkdirs()
+            new File(testDir, 'eula.txt').text = 'eula=true\n'
+        }
+    }
+}
+
+tasks.register('auditOfficeVisuals', Exec) {
+    commandLine 'python3', 'tools/audit_visuals.py'
+}
+tasks.named('check') { dependsOn 'auditOfficeVisuals' }
+
+// Resolve both launch classpaths once. The smoke harness runs the three game
+// processes directly, without competing Gradle daemons or overlapping builds.
+tasks.register('prepareEquipmentSmoke') {
+    dependsOn 'gametestClasses', 'configureClientLaunch'
+    doLast {
+        def output = file(providers.gradleProperty('equipmentLaunchDir').get())
+        output.mkdirs()
+        [server: 'runServer', client: 'runClientGameTest'].each { side, taskName ->
+            def paths = tasks.named(taskName, JavaExec).get().classpath
+            if (paths.empty) throw new GradleException("Missing launch classpath for $side")
+            new File(output, "${side}.args").text = '-classpath\n"' + paths.asPath.replace('\\', '/') + '"\n'
+        }
+    }
+}
+
+tasks.withType(AbstractArchiveTask).configureEach {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

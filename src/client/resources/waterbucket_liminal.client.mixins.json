@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.waterbucket.liminal.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["FlashlightBlockUpdatesMixin", "FlashlightEntityLightMixin", "AcousticChannelMixin", "AcousticLibraryMixin", "AcousticSoundEngineMixin", "CaptureFrameMixin", "ScreenshotMixin", "EquipmentInputMixin", "EquipmentScrollMixin", "PlayerEquipmentMixin", "PlayerHandlingModelMixin", "GroundEquipmentMixin", "ThermalLightMixin", "FirstPersonMixin", "FlashlightHandMixin", "CarryCameraMixin","CarryDamageMixin", "CamcorderLensMixin", "InteriorFogMixin", "TransitScreenMixin", "DeathScreenMixin"],
+  "injectors": {"defaultRequire": 1}
+}

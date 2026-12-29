@@ -1,0 +1,148 @@
+{
+  "ambientocclusion": true,
+  "textures": {
+    "black_plastic": "waterbucket_liminal:block/black_plastic",
+    "exit_face": "waterbucket_liminal:block/exit_face",
+    "particle": "waterbucket_liminal:block/trim"
+  },
+  "elements": [
+    {
+      "from": [
+        2,
+        11,
+        0
+      ],
+      "to": [
+        14,
+        15.8,
+        1.8
+      ],
+      "faces": {
+        "north": {
+          "texture": "#black_plastic",
+          "uv": [
+            0,
+            0,
+            12,
+            4.800000000000001
+          ]
+        },
+        "south": {
+          "texture": "#black_plastic",
+          "uv": [
+            0,
+            0,
+            12,
+            4.800000000000001
+          ]
+        },
+        "east": {
+          "texture": "#black_plastic",
+          "uv": [
+            0,
+            0,
+            1.8,
+            4.800000000000001
+          ]
+        },
+        "west": {
+          "texture": "#black_plastic",
+          "uv": [
+            0,
+            0,
+            1.8,
+            4.800000000000001
+          ]
+        },
+        "up": {
+          "texture": "#black_plastic",
+          "uv": [
+            0,
+            0,
+            12,
+            1.8
+          ]
+        },
+        "down": {
+          "texture": "#black_plastic",
+          "uv": [
+            0,
+            0,
+            12,
+            1.8
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.5,
+        11.45,
+        1.8
+      ],
+      "to": [
+        13.5,
+        15.35,
+        1.95
+      ],
+      "faces": {
+        "north": {
+          "texture": "#exit_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "south": {
+          "texture": "#exit_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "east": {
+          "texture": "#exit_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "west": {
+          "texture": "#exit_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "up": {
+          "texture": "#exit_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        },
+        "down": {
+          "texture": "#exit_face",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      },
+      "light_emission": 10,
+      "shade": false
+    }
+  ]
+}

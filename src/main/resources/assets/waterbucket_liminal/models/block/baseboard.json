@@ -1,0 +1,146 @@
+{
+  "ambientocclusion": true,
+  "textures": {
+    "trim": "waterbucket_liminal:block/trim",
+    "veneer": "waterbucket_liminal:block/veneer",
+    "particle": "waterbucket_liminal:block/trim"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        2,
+        0.7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ]
+        },
+        "south": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ]
+        },
+        "east": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            0.7,
+            2
+          ]
+        },
+        "west": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            0.7,
+            2
+          ]
+        },
+        "up": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            16,
+            0.7
+          ]
+        },
+        "down": {
+          "texture": "#trim",
+          "uv": [
+            0,
+            0,
+            16,
+            0.7
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        2,
+        0
+      ],
+      "to": [
+        16,
+        2.4,
+        0.5
+      ],
+      "faces": {
+        "north": {
+          "texture": "#veneer",
+          "uv": [
+            0,
+            0,
+            16,
+            0.3999999999999999
+          ]
+        },
+        "south": {
+          "texture": "#veneer",
+          "uv": [
+            0,
+            0,
+            16,
+            0.3999999999999999
+          ]
+        },
+        "east": {
+          "texture": "#veneer",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.3999999999999999
+          ]
+        },
+        "west": {
+          "texture": "#veneer",
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.3999999999999999
+          ]
+        },
+        "up": {
+          "texture": "#veneer",
+          "uv": [
+            0,
+            0,
+            16,
+            0.5
+          ]
+        },
+        "down": {
+          "texture": "#veneer",
+          "uv": [
+            0,
+            0,
+            16,
+            0.5
+          ]
+        }
+      }
+    }
+  ]
+}

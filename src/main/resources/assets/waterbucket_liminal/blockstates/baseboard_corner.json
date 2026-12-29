@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "waterbucket_liminal:block/baseboard_corner"
+    },
+    "facing=east": {
+      "model": "waterbucket_liminal:block/baseboard_corner",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "waterbucket_liminal:block/baseboard_corner",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "waterbucket_liminal:block/baseboard_corner",
+      "y": 270
+    }
+  }
+}

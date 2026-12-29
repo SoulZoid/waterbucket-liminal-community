@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "waterbucket_liminal:block/glass_highlight"
+    },
+    "facing=east": {
+      "model": "waterbucket_liminal:block/glass_highlight",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "waterbucket_liminal:block/glass_highlight",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "waterbucket_liminal:block/glass_highlight",
+      "y": 270
+    }
+  }
+}

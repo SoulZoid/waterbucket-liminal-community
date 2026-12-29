@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "waterbucket_liminal:block/tread_three"
+    },
+    "facing=east": {
+      "model": "waterbucket_liminal:block/tread_three",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "waterbucket_liminal:block/tread_three",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "waterbucket_liminal:block/tread_three",
+      "y": 270
+    }
+  }
+}

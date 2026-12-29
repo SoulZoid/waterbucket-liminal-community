@@ -1,0 +1,13 @@
+{
+  "type": "waterbucket_liminal:complex",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "waterbucket_liminal:interior",
+      "features": false,
+      "lakes": false,
+      "layers": [],
+      "structure_overrides": []
+    }
+  }
+}

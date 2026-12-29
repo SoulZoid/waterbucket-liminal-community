@@ -1,0 +1,38 @@
+Third-party notices — review draft
+
+The release build resolves dependencies separately. Before distribution,
+inspect the remapped JAR and source archive for bundled third-party material
+and preserve all notices required for material actually redistributed.
+
+Fabric Loader, Fabric API and Fabric Loom — Apache-2.0.
+https://github.com/FabricMC/fabric-loader
+https://github.com/FabricMC/fabric
+https://github.com/FabricMC/fabric-loom
+
+GeckoLib — MIT according to its upstream project listing.
+https://github.com/bernie-g/geckolib
+
+JUnit 5 — EPL-2.0, used for tests.
+https://github.com/junit-team/junit-framework
+
+Gradle wrapper scripts and JAR — Apache-2.0; retain their upstream notices.
+https://github.com/gradle/gradle
+
+Minecraft and official mappings are obtained by the build from upstream.
+Review Mojang's terms and keep Minecraft software and assets out of releases.
+https://www.minecraft.net/eula
+
+Generator tools use NumPy, Pillow and libsndfile respectively. Those tools are
+installed separately. Review their resolved versions and bundled notices if
+shipping a generator environment.
+
+Asset provenance remains under review. See the private publication audit before
+approving redistribution of this tree or its build outputs.
+
+The optional release cue generator uses FFmpeg with libvorbis to encode original
+waveforms. The tools are installed separately from the mod.
+
+Optional plant-label tooling rasterizes marks with system DejaVu fonts.
+The installed font files are not included in this source tree or mod JAR.
+The in-game interface references the installed Minecraft default font.
+https://dejavu-fonts.github.io/License.html

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.waterbucket.liminal.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ExpeditionInventoryMixin", "ExpeditionPickupMixin", "FoodDataMixin", "CraftingMenuMixin", "ServerChunkCacheAccess", "ChunkStorageAccess", "AcousticFootstepMixin", "AcousticDoorMixin", "InjuryPoseMixin"],
+  "injectors": {"defaultRequire": 1}
+}

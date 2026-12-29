@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "waterbucket_liminal:block/bed_foot"
+    },
+    "facing=east": {
+      "model": "waterbucket_liminal:block/bed_foot",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "waterbucket_liminal:block/bed_foot",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "waterbucket_liminal:block/bed_foot",
+      "y": 270
+    }
+  }
+}

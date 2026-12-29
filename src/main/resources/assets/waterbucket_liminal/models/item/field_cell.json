@@ -1,0 +1,153 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "particle": "#shell",
+    "shell": "waterbucket_liminal:block/cell_shell",
+    "cap": "waterbucket_liminal:block/cell_cap",
+    "stripe": "waterbucket_liminal:block/cell_stripe"
+  },
+  "elements": [
+    {
+      "from": [
+        6.4,
+        5.8,
+        2
+      ],
+      "to": [
+        9.6,
+        10.2,
+        13.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#shell"
+        },
+        "south": {
+          "texture": "#shell"
+        },
+        "east": {
+          "texture": "#shell"
+        },
+        "west": {
+          "texture": "#shell"
+        },
+        "up": {
+          "texture": "#shell"
+        },
+        "down": {
+          "texture": "#shell"
+        }
+      }
+    },
+    {
+      "from": [
+        6.2,
+        5.6,
+        2
+      ],
+      "to": [
+        9.8,
+        10.4,
+        3.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cap"
+        },
+        "south": {
+          "texture": "#cap"
+        },
+        "east": {
+          "texture": "#cap"
+        },
+        "west": {
+          "texture": "#cap"
+        },
+        "up": {
+          "texture": "#cap"
+        },
+        "down": {
+          "texture": "#cap"
+        }
+      }
+    },
+    {
+      "from": [
+        6.2,
+        5.6,
+        12.4
+      ],
+      "to": [
+        9.8,
+        10.4,
+        13.9
+      ],
+      "faces": {
+        "north": {
+          "texture": "#stripe"
+        },
+        "south": {
+          "texture": "#stripe"
+        },
+        "east": {
+          "texture": "#stripe"
+        },
+        "west": {
+          "texture": "#stripe"
+        },
+        "up": {
+          "texture": "#stripe"
+        },
+        "down": {
+          "texture": "#stripe"
+        }
+      }
+    },
+    {
+      "from": [
+        7.1,
+        6.6,
+        13.9
+      ],
+      "to": [
+        8.9,
+        9.4,
+        14.7
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cap"
+        },
+        "south": {
+          "texture": "#cap"
+        },
+        "east": {
+          "texture": "#cap"
+        },
+        "west": {
+          "texture": "#cap"
+        },
+        "up": {
+          "texture": "#cap"
+        },
+        "down": {
+          "texture": "#cap"
+        }
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [
+        24,
+        135,
+        -15
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ]
+    }
+  }
+}

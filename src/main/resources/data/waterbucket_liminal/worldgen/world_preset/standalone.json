@@ -1,0 +1,30 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "minecraft:overworld",
+      "generator": {
+        "type": "minecraft:flat",
+        "settings": {
+          "biome": "waterbucket_liminal:interior",
+          "features": false,
+          "lakes": false,
+          "layers": [],
+          "structure_overrides": []
+        }
+      }
+    },
+    "waterbucket_liminal:complex": {
+      "type": "waterbucket_liminal:complex",
+      "generator": {
+        "type": "minecraft:flat",
+        "settings": {
+          "biome": "waterbucket_liminal:interior",
+          "features": false,
+          "lakes": false,
+          "layers": [],
+          "structure_overrides": []
+        }
+      }
+    }
+  }
+}

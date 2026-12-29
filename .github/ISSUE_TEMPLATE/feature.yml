@@ -1,0 +1,9 @@
+name: Feature proposal
+description: Propose a gameplay or development improvement
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Use case and proposed behavior
+    validations:
+      required: true

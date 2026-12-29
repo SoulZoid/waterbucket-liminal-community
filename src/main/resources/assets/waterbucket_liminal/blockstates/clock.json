@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "waterbucket_liminal:block/clock"
+    },
+    "facing=east": {
+      "model": "waterbucket_liminal:block/clock",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "waterbucket_liminal:block/clock",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "waterbucket_liminal:block/clock",
+      "y": 270
+    }
+  }
+}

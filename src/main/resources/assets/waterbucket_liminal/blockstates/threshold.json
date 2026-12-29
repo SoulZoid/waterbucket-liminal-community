@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "waterbucket_liminal:block/threshold"
+    },
+    "facing=east": {
+      "model": "waterbucket_liminal:block/threshold",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "waterbucket_liminal:block/threshold",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "waterbucket_liminal:block/threshold",
+      "y": 270
+    }
+  }
+}

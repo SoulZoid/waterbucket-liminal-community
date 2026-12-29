@@ -1,0 +1,19 @@
+{
+  "routes": [
+    {"id":"electrical","stages":[
+      {"id":"main_power","sensor":true,"after":[]},
+      {"id":"control_bus","sensor":true,"after":["main_power"]},
+      {"id":"freight_feed","sensor":true,"after":["control_bus"]}
+    ]},
+    {"id":"administrative","stages":[
+      {"id":"manifest","after":[]},
+      {"id":"endorse","after":["manifest"]},
+      {"id":"priority","after":["endorse"]}
+    ]},
+    {"id":"maintenance","stages":[
+      {"id":"isolate","after":[]},
+      {"id":"prime","after":[]},
+      {"id":"service","after":["isolate","prime"]}
+    ]}
+  ]
+}

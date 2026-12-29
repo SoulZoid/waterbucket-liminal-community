@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.waterbucket.liminal.test.office",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["OfficePowerAccessor", "FixedOfficeSeedMixin", "ReviewFootprintMixin"],
+  "injectors": {"defaultRequire": 1}
+}

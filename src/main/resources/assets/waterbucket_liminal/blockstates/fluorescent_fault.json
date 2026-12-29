@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,lit=false": {
+      "model": "waterbucket_liminal:block/fluorescent_fault"
+    },
+    "facing=north,lit=true": {
+      "model": "waterbucket_liminal:block/fluorescent_fault_surge"
+    },
+    "facing=east,lit=false": {
+      "model": "waterbucket_liminal:block/fluorescent_fault",
+      "y": 90
+    },
+    "facing=east,lit=true": {
+      "model": "waterbucket_liminal:block/fluorescent_fault_surge",
+      "y": 90
+    },
+    "facing=south,lit=false": {
+      "model": "waterbucket_liminal:block/fluorescent_fault",
+      "y": 180
+    },
+    "facing=south,lit=true": {
+      "model": "waterbucket_liminal:block/fluorescent_fault_surge",
+      "y": 180
+    },
+    "facing=west,lit=false": {
+      "model": "waterbucket_liminal:block/fluorescent_fault",
+      "y": 270
+    },
+    "facing=west,lit=true": {
+      "model": "waterbucket_liminal:block/fluorescent_fault_surge",
+      "y": 270
+    }
+  }
+}

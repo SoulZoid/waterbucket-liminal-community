@@ -1,0 +1,77 @@
+{
+  "air_handler": {
+    "sounds": [
+      "waterbucket_liminal:air_handler"
+    ]
+  },
+  "departure": {
+    "sounds": [
+      "waterbucket_liminal:departure"
+    ]
+  },
+  "exposure": {
+    "sounds": [
+      "waterbucket_liminal:exposure"
+    ]
+  },
+  "duct_knock": {
+    "sounds": [
+      "waterbucket_liminal:duct_knock"
+    ]
+  },
+  "relay_click": {
+    "sounds": [
+      "waterbucket_liminal:relay_click"
+    ]
+  },
+  "freight_start": {
+    "sounds": [
+      "waterbucket_liminal:freight_start"
+    ]
+  },
+  "freight_motor": {
+    "sounds": [
+      "waterbucket_liminal:freight_motor"
+    ]
+  },
+  "freight_stop": {
+    "sounds": [
+      "waterbucket_liminal:freight_stop"
+    ]
+  },
+  "office_ring": {
+    "sounds": [
+      "waterbucket_liminal:office_ring"
+    ]
+  },
+  "paper_feed": {
+    "sounds": [
+      "waterbucket_liminal:paper_feed"
+    ]
+  },
+  "upper_floor": {
+    "sounds": [
+      "waterbucket_liminal:upper_floor"
+    ]
+  },
+  "compressor": {
+    "sounds": [
+      "waterbucket_liminal:compressor"
+    ]
+  },
+  "key_return": {
+    "sounds": [
+      "waterbucket_liminal:key_return"
+    ]
+  },
+  "terminal_chime": {
+    "sounds": [
+      "waterbucket_liminal:terminal_chime"
+    ]
+  },
+  "pressure_loss": {
+    "sounds": [
+      "waterbucket_liminal:pressure_loss"
+    ]
+  }
+}

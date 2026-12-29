@@ -1,0 +1,148 @@
+{
+  "ambientocclusion": true,
+  "textures": {
+    "emergency_diffuser": "waterbucket_liminal:block/emergency_diffuser",
+    "industrial_steel": "waterbucket_liminal:block/industrial_steel",
+    "particle": "waterbucket_liminal:block/trim"
+  },
+  "elements": [
+    {
+      "from": [
+        3.5,
+        9,
+        0
+      ],
+      "to": [
+        12.5,
+        14,
+        2
+      ],
+      "faces": {
+        "north": {
+          "texture": "#industrial_steel",
+          "uv": [
+            0,
+            0,
+            9.0,
+            5
+          ]
+        },
+        "south": {
+          "texture": "#industrial_steel",
+          "uv": [
+            0,
+            0,
+            9.0,
+            5
+          ]
+        },
+        "east": {
+          "texture": "#industrial_steel",
+          "uv": [
+            0,
+            0,
+            2,
+            5
+          ]
+        },
+        "west": {
+          "texture": "#industrial_steel",
+          "uv": [
+            0,
+            0,
+            2,
+            5
+          ]
+        },
+        "up": {
+          "texture": "#industrial_steel",
+          "uv": [
+            0,
+            0,
+            9.0,
+            2
+          ]
+        },
+        "down": {
+          "texture": "#industrial_steel",
+          "uv": [
+            0,
+            0,
+            9.0,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        4,
+        9.5,
+        2
+      ],
+      "to": [
+        12,
+        13.5,
+        3.25
+      ],
+      "faces": {
+        "north": {
+          "texture": "#emergency_diffuser",
+          "uv": [
+            0,
+            0,
+            8,
+            4.0
+          ]
+        },
+        "south": {
+          "texture": "#emergency_diffuser",
+          "uv": [
+            0,
+            0,
+            8,
+            4.0
+          ]
+        },
+        "east": {
+          "texture": "#emergency_diffuser",
+          "uv": [
+            0,
+            0,
+            1.25,
+            4.0
+          ]
+        },
+        "west": {
+          "texture": "#emergency_diffuser",
+          "uv": [
+            0,
+            0,
+            1.25,
+            4.0
+          ]
+        },
+        "up": {
+          "texture": "#emergency_diffuser",
+          "uv": [
+            0,
+            0,
+            8,
+            1.25
+          ]
+        },
+        "down": {
+          "texture": "#emergency_diffuser",
+          "uv": [
+            0,
+            0,
+            8,
+            1.25
+          ]
+        }
+      },
+      "light_emission": 10,
+      "shade": false
+    }
+  ]
+}

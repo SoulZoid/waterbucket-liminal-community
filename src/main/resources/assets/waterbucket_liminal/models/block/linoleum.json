@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "waterbucket_liminal:block/linoleum"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "waterbucket_liminal:block/lift_panel",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "waterbucket_liminal:block/lift_panel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "waterbucket_liminal:block/lift_panel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "waterbucket_liminal:block/lift_panel",
+      "y": 270
+    }
+  }
+}

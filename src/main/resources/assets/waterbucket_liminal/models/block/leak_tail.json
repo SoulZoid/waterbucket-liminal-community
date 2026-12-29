@@ -1,0 +1,32 @@
+{
+  "ambientocclusion": true,
+  "textures": {
+    "leak_tail_decal": "waterbucket_liminal:block/leak_tail_decal",
+    "particle": "waterbucket_liminal:block/trim"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        0.08
+      ],
+      "to": [
+        16,
+        16,
+        0.08
+      ],
+      "faces": {
+        "south": {
+          "texture": "#leak_tail_decal",
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ]
+        }
+      }
+    }
+  ]
+}

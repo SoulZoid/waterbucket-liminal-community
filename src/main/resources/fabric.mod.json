@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "waterbucket_liminal",
+  "version": "${version}",
+  "name": "Waterbucket Liminal",
+  "description": "Standalone multiplayer horror expeditions.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.waterbucket.liminal.Liminal"
+    ],
+    "client": [
+      "dev.waterbucket.liminal.client.LiminalClient"
+    ]
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "1.21.5",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "geckolib": ">=5.1.0"
+  },
+  "mixins": [
+    "waterbucket_liminal.mixins.json",
+    {
+      "config": "waterbucket_liminal.client.mixins.json",
+      "environment": "client"
+    }
+  ]
+}

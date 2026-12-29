@@ -1,0 +1,19 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "shell": "waterbucket_liminal:block/painted_concrete",
+    "rubber": "waterbucket_liminal:block/black_plastic",
+    "trim": "waterbucket_liminal:block/industrial_steel",
+    "reflector": "waterbucket_liminal:block/chrome",
+    "glass": "waterbucket_liminal:block/screen",
+    "strap": "waterbucket_liminal:block/rubber",
+    "record": "waterbucket_liminal:block/field_red",
+    "battery": "waterbucket_liminal:block/black_plastic",
+    "particle": "waterbucket_liminal:block/painted_concrete"
+  },
+  "elements": [
+    {"from":[4.98,5.8,5.25],"to":[5.37,10.02,11.68],"faces":{"north":{"texture":"#rubber"},"south":{"texture":"#rubber"},"east":{"texture":"#rubber"},"west":{"texture":"#rubber"},"up":{"texture":"#rubber"},"down":{"texture":"#rubber"}}},
+    {"from":[5.36,6.24,5.73],"to":[5.4,9.58,11.2],"faces":{"north":{"texture":"#glass"},"south":{"texture":"#glass"},"east":{"texture":"#glass"},"west":{"texture":"#glass"},"up":{"texture":"#glass"},"down":{"texture":"#glass"}}},
+    {"from":[5.36,6.2,10.83],"to":[5.41,6.42,11.13],"faces":{"north":{"texture":"#trim"},"south":{"texture":"#trim"},"east":{"texture":"#trim"},"west":{"texture":"#trim"},"up":{"texture":"#trim"},"down":{"texture":"#trim"}}}
+  ]
+}

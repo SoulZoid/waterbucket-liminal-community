@@ -1,0 +1,913 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "canvas": "waterbucket_liminal:block/field_canvas",
+    "lining": "waterbucket_liminal:block/field_webbing",
+    "base": "waterbucket_liminal:block/rubber",
+    "zip": "waterbucket_liminal:block/industrial_steel",
+    "patch": "waterbucket_liminal:block/field_leather",
+    "thread": "waterbucket_liminal:block/field_thread",
+    "particle": "waterbucket_liminal:block/field_canvas"
+  },
+  "elements": [
+    {
+      "name": "woven body",
+      "from": [
+        4,
+        3.1,
+        5.6
+      ],
+      "to": [
+        12,
+        12.5,
+        10.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#canvas"
+        },
+        "south": {
+          "texture": "#canvas"
+        },
+        "east": {
+          "texture": "#canvas"
+        },
+        "west": {
+          "texture": "#canvas"
+        },
+        "up": {
+          "texture": "#canvas"
+        },
+        "down": {
+          "texture": "#canvas"
+        }
+      }
+    },
+    {
+      "name": "crown",
+      "from": [
+        4.7,
+        12.5,
+        6.1
+      ],
+      "to": [
+        11.3,
+        13.25,
+        10.1
+      ],
+      "faces": {
+        "north": {
+          "texture": "#canvas"
+        },
+        "south": {
+          "texture": "#canvas"
+        },
+        "east": {
+          "texture": "#canvas"
+        },
+        "west": {
+          "texture": "#canvas"
+        },
+        "up": {
+          "texture": "#canvas"
+        },
+        "down": {
+          "texture": "#canvas"
+        }
+      }
+    },
+    {
+      "name": "reinforced bottom",
+      "from": [
+        3.95,
+        2.4,
+        5.5
+      ],
+      "to": [
+        12.05,
+        3.25,
+        10.48
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "name": "front pocket",
+      "from": [
+        4.6,
+        3.25,
+        4.1
+      ],
+      "to": [
+        11.4,
+        7.7,
+        5.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lining"
+        },
+        "south": {
+          "texture": "#lining"
+        },
+        "east": {
+          "texture": "#lining"
+        },
+        "west": {
+          "texture": "#lining"
+        },
+        "up": {
+          "texture": "#lining"
+        },
+        "down": {
+          "texture": "#lining"
+        }
+      }
+    },
+    {
+      "name": "pocket zipper",
+      "from": [
+        4.55,
+        7.45,
+        4.04
+      ],
+      "to": [
+        11.45,
+        7.79,
+        5.62
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "name": "zip pull",
+      "from": [
+        10.3,
+        6.9,
+        3.84
+      ],
+      "to": [
+        10.55,
+        7.7,
+        4.12
+      ],
+      "faces": {
+        "north": {
+          "texture": "#zip"
+        },
+        "south": {
+          "texture": "#zip"
+        },
+        "east": {
+          "texture": "#zip"
+        },
+        "west": {
+          "texture": "#zip"
+        },
+        "up": {
+          "texture": "#zip"
+        },
+        "down": {
+          "texture": "#zip"
+        }
+      }
+    },
+    {
+      "name": "leather patch",
+      "from": [
+        6.6,
+        9.4,
+        5.47
+      ],
+      "to": [
+        9.4,
+        10.65,
+        5.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#patch"
+        },
+        "south": {
+          "texture": "#patch"
+        },
+        "east": {
+          "texture": "#patch"
+        },
+        "west": {
+          "texture": "#patch"
+        },
+        "up": {
+          "texture": "#patch"
+        },
+        "down": {
+          "texture": "#patch"
+        }
+      }
+    },
+    {
+      "name": "brand thread",
+      "from": [
+        7.05,
+        9.94,
+        5.39
+      ],
+      "to": [
+        8.95,
+        10.12,
+        5.48
+      ],
+      "faces": {
+        "north": {
+          "texture": "#thread"
+        },
+        "south": {
+          "texture": "#thread"
+        },
+        "east": {
+          "texture": "#thread"
+        },
+        "west": {
+          "texture": "#thread"
+        },
+        "up": {
+          "texture": "#thread"
+        },
+        "down": {
+          "texture": "#thread"
+        }
+      }
+    },
+    {
+      "name": "crown zip",
+      "from": [
+        4.62,
+        13.23,
+        7.2
+      ],
+      "to": [
+        11.38,
+        13.36,
+        7.56
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "name": "side zip",
+      "from": [
+        3.9,
+        3.25,
+        7.2
+      ],
+      "to": [
+        4.02,
+        12.55,
+        7.56
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "name": "front seam",
+      "from": [
+        4.2,
+        3.24,
+        5.51
+      ],
+      "to": [
+        4.42,
+        12.37,
+        5.61
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lining"
+        },
+        "south": {
+          "texture": "#lining"
+        },
+        "east": {
+          "texture": "#lining"
+        },
+        "west": {
+          "texture": "#lining"
+        },
+        "up": {
+          "texture": "#lining"
+        },
+        "down": {
+          "texture": "#lining"
+        }
+      }
+    },
+    {
+      "name": "webbing",
+      "from": [
+        4.77,
+        4,
+        10.36
+      ],
+      "to": [
+        5.85,
+        13.65,
+        10.72
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lining"
+        },
+        "south": {
+          "texture": "#lining"
+        },
+        "east": {
+          "texture": "#lining"
+        },
+        "west": {
+          "texture": "#lining"
+        },
+        "up": {
+          "texture": "#lining"
+        },
+        "down": {
+          "texture": "#lining"
+        }
+      }
+    },
+    {
+      "name": "padded shoulder strap",
+      "from": [
+        4.77,
+        13.47,
+        10.1
+      ],
+      "to": [
+        5.85,
+        14,
+        15.37
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lining"
+        },
+        "south": {
+          "texture": "#lining"
+        },
+        "east": {
+          "texture": "#lining"
+        },
+        "west": {
+          "texture": "#lining"
+        },
+        "up": {
+          "texture": "#lining"
+        },
+        "down": {
+          "texture": "#lining"
+        }
+      }
+    },
+    {
+      "name": "chest strap",
+      "from": [
+        4.77,
+        4.9,
+        14.91
+      ],
+      "to": [
+        5.85,
+        13.85,
+        15.45
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lining"
+        },
+        "south": {
+          "texture": "#lining"
+        },
+        "east": {
+          "texture": "#lining"
+        },
+        "west": {
+          "texture": "#lining"
+        },
+        "up": {
+          "texture": "#lining"
+        },
+        "down": {
+          "texture": "#lining"
+        }
+      }
+    },
+    {
+      "name": "adjuster",
+      "from": [
+        4.71,
+        6.5,
+        15.4
+      ],
+      "to": [
+        5.909999999999999,
+        7.13,
+        15.66
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "name": "adjuster bar",
+      "from": [
+        4.869999999999999,
+        6.73,
+        15.55
+      ],
+      "to": [
+        5.75,
+        6.92,
+        15.72
+      ],
+      "faces": {
+        "north": {
+          "texture": "#zip"
+        },
+        "south": {
+          "texture": "#zip"
+        },
+        "east": {
+          "texture": "#zip"
+        },
+        "west": {
+          "texture": "#zip"
+        },
+        "up": {
+          "texture": "#zip"
+        },
+        "down": {
+          "texture": "#zip"
+        }
+      }
+    },
+    {
+      "name": "handle riser",
+      "from": [
+        6.5,
+        13.1,
+        9.6
+      ],
+      "to": [
+        6.9,
+        14.38,
+        10.02
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "name": "side zip",
+      "from": [
+        11.98,
+        3.25,
+        7.2
+      ],
+      "to": [
+        12.1,
+        12.55,
+        7.56
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "name": "front seam",
+      "from": [
+        11.58,
+        3.24,
+        5.51
+      ],
+      "to": [
+        11.8,
+        12.37,
+        5.61
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lining"
+        },
+        "south": {
+          "texture": "#lining"
+        },
+        "east": {
+          "texture": "#lining"
+        },
+        "west": {
+          "texture": "#lining"
+        },
+        "up": {
+          "texture": "#lining"
+        },
+        "down": {
+          "texture": "#lining"
+        }
+      }
+    },
+    {
+      "name": "webbing",
+      "from": [
+        10.15,
+        4,
+        10.36
+      ],
+      "to": [
+        11.23,
+        13.65,
+        10.72
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lining"
+        },
+        "south": {
+          "texture": "#lining"
+        },
+        "east": {
+          "texture": "#lining"
+        },
+        "west": {
+          "texture": "#lining"
+        },
+        "up": {
+          "texture": "#lining"
+        },
+        "down": {
+          "texture": "#lining"
+        }
+      }
+    },
+    {
+      "name": "padded shoulder strap",
+      "from": [
+        10.15,
+        13.47,
+        10.1
+      ],
+      "to": [
+        11.23,
+        14,
+        15.37
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lining"
+        },
+        "south": {
+          "texture": "#lining"
+        },
+        "east": {
+          "texture": "#lining"
+        },
+        "west": {
+          "texture": "#lining"
+        },
+        "up": {
+          "texture": "#lining"
+        },
+        "down": {
+          "texture": "#lining"
+        }
+      }
+    },
+    {
+      "name": "chest strap",
+      "from": [
+        10.15,
+        4.9,
+        14.91
+      ],
+      "to": [
+        11.23,
+        13.85,
+        15.45
+      ],
+      "faces": {
+        "north": {
+          "texture": "#lining"
+        },
+        "south": {
+          "texture": "#lining"
+        },
+        "east": {
+          "texture": "#lining"
+        },
+        "west": {
+          "texture": "#lining"
+        },
+        "up": {
+          "texture": "#lining"
+        },
+        "down": {
+          "texture": "#lining"
+        }
+      }
+    },
+    {
+      "name": "adjuster",
+      "from": [
+        10.09,
+        6.5,
+        15.4
+      ],
+      "to": [
+        11.290000000000001,
+        7.13,
+        15.66
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "name": "adjuster bar",
+      "from": [
+        10.25,
+        6.73,
+        15.55
+      ],
+      "to": [
+        11.13,
+        6.92,
+        15.72
+      ],
+      "faces": {
+        "north": {
+          "texture": "#zip"
+        },
+        "south": {
+          "texture": "#zip"
+        },
+        "east": {
+          "texture": "#zip"
+        },
+        "west": {
+          "texture": "#zip"
+        },
+        "up": {
+          "texture": "#zip"
+        },
+        "down": {
+          "texture": "#zip"
+        }
+      }
+    },
+    {
+      "name": "handle riser",
+      "from": [
+        9.1,
+        13.1,
+        9.6
+      ],
+      "to": [
+        9.5,
+        14.38,
+        10.02
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    },
+    {
+      "name": "grab handle",
+      "from": [
+        6.5,
+        14.38,
+        9.6
+      ],
+      "to": [
+        9.5,
+        14.78,
+        10.02
+      ],
+      "faces": {
+        "north": {
+          "texture": "#base"
+        },
+        "south": {
+          "texture": "#base"
+        },
+        "east": {
+          "texture": "#base"
+        },
+        "west": {
+          "texture": "#base"
+        },
+        "up": {
+          "texture": "#base"
+        },
+        "down": {
+          "texture": "#base"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [90, 0, 0],
+      "translation": [0, 1.45, -5.26],
+      "scale": [0.8, 0.8, 0.8]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [90, 0, 0],
+      "translation": [0, 1.45, -5.26],
+      "scale": [0.8, 0.8, 0.8]
+    },
+    "gui": {
+      "rotation": [
+        22,
+        150,
+        0
+      ],
+      "translation": [
+        0,
+        -0.5,
+        0
+      ],
+      "scale": [
+        0.98,
+        0.98,
+        0.98
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        2.8,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    }
+  }
+}

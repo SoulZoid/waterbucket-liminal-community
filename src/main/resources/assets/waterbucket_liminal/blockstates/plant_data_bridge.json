@@ -1,0 +1,1 @@
+{"variants":{"facing=north":{"model":"waterbucket_liminal:block/plant_data_bridge","y":0},"facing=east":{"model":"waterbucket_liminal:block/plant_data_bridge","y":90},"facing=south":{"model":"waterbucket_liminal:block/plant_data_bridge","y":180},"facing=west":{"model":"waterbucket_liminal:block/plant_data_bridge","y":270}}}

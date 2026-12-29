@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "waterbucket_liminal:block/profile_collision"
+    },
+    "facing=east": {
+      "model": "waterbucket_liminal:block/profile_collision"
+    },
+    "facing=south": {
+      "model": "waterbucket_liminal:block/profile_collision"
+    },
+    "facing=west": {
+      "model": "waterbucket_liminal:block/profile_collision"
+    }
+  }
+}

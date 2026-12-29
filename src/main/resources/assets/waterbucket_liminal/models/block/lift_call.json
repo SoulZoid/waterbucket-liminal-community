@@ -1,0 +1,106 @@
+{
+  "textures": {
+    "particle": "waterbucket_liminal:block/lift_brushed_steel",
+    "plate": "waterbucket_liminal:block/lift_brushed_steel",
+    "trim": "waterbucket_liminal:block/lift_leaf",
+    "lamp": "waterbucket_liminal:block/lift_leaf"
+  },
+  "elements": [
+    {
+      "from": [
+        5.4,
+        0.64,
+        15.04
+      ],
+      "to": [
+        10.56,
+        6.24,
+        16
+      ],
+      "faces": {
+        "up": {
+          "texture": "#plate"
+        },
+        "down": {
+          "texture": "#plate"
+        },
+        "north": {
+          "texture": "#plate"
+        },
+        "south": {
+          "texture": "#plate"
+        },
+        "east": {
+          "texture": "#plate"
+        },
+        "west": {
+          "texture": "#plate"
+        }
+      }
+    },
+    {
+      "from": [
+        7,
+        2.7,
+        14.75
+      ],
+      "to": [
+        9,
+        4.45,
+        15.05
+      ],
+      "faces": {
+        "up": {
+          "texture": "#trim"
+        },
+        "down": {
+          "texture": "#trim"
+        },
+        "north": {
+          "texture": "#trim"
+        },
+        "south": {
+          "texture": "#trim"
+        },
+        "east": {
+          "texture": "#trim"
+        },
+        "west": {
+          "texture": "#trim"
+        }
+      }
+    },
+    {
+      "from": [
+        7.65,
+        3.1,
+        14.69
+      ],
+      "to": [
+        8.35,
+        4.05,
+        14.76
+      ],
+      "faces": {
+        "up": {
+          "texture": "#lamp"
+        },
+        "down": {
+          "texture": "#lamp"
+        },
+        "north": {
+          "texture": "#lamp"
+        },
+        "south": {
+          "texture": "#lamp"
+        },
+        "east": {
+          "texture": "#lamp"
+        },
+        "west": {
+          "texture": "#lamp"
+        }
+      }
+    }
+  ]
+}

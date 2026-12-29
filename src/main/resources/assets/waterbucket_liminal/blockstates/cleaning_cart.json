@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "waterbucket_liminal:block/cleaning_cart"
+    },
+    "facing=east": {
+      "model": "waterbucket_liminal:block/cleaning_cart",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "waterbucket_liminal:block/cleaning_cart",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "waterbucket_liminal:block/cleaning_cart",
+      "y": 270
+    }
+  }
+}

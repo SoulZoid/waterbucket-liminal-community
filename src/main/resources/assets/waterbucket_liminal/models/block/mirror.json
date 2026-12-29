@@ -1,0 +1,146 @@
+{
+  "ambientocclusion": true,
+  "textures": {
+    "chrome": "waterbucket_liminal:block/chrome",
+    "mirror": "waterbucket_liminal:block/mirror",
+    "particle": "waterbucket_liminal:block/trim"
+  },
+  "elements": [
+    {
+      "from": [
+        2.25,
+        3.5,
+        0
+      ],
+      "to": [
+        13.75,
+        16,
+        0.45
+      ],
+      "faces": {
+        "north": {
+          "texture": "#chrome",
+          "uv": [
+            0,
+            0,
+            11.5,
+            12.5
+          ]
+        },
+        "south": {
+          "texture": "#chrome",
+          "uv": [
+            0,
+            0,
+            11.5,
+            12.5
+          ]
+        },
+        "east": {
+          "texture": "#chrome",
+          "uv": [
+            0,
+            0,
+            0.45,
+            12.5
+          ]
+        },
+        "west": {
+          "texture": "#chrome",
+          "uv": [
+            0,
+            0,
+            0.45,
+            12.5
+          ]
+        },
+        "up": {
+          "texture": "#chrome",
+          "uv": [
+            0,
+            0,
+            11.5,
+            0.45
+          ]
+        },
+        "down": {
+          "texture": "#chrome",
+          "uv": [
+            0,
+            0,
+            11.5,
+            0.45
+          ]
+        }
+      }
+    },
+    {
+      "from": [
+        2.8,
+        4.05,
+        0.45
+      ],
+      "to": [
+        13.2,
+        15.5,
+        0.65
+      ],
+      "faces": {
+        "north": {
+          "texture": "#mirror",
+          "uv": [
+            0,
+            0,
+            10.399999999999999,
+            11.45
+          ]
+        },
+        "south": {
+          "texture": "#mirror",
+          "uv": [
+            0,
+            0,
+            10.399999999999999,
+            11.45
+          ]
+        },
+        "east": {
+          "texture": "#mirror",
+          "uv": [
+            0,
+            0,
+            0.2,
+            11.45
+          ]
+        },
+        "west": {
+          "texture": "#mirror",
+          "uv": [
+            0,
+            0,
+            0.2,
+            11.45
+          ]
+        },
+        "up": {
+          "texture": "#mirror",
+          "uv": [
+            0,
+            0,
+            10.399999999999999,
+            0.2
+          ]
+        },
+        "down": {
+          "texture": "#mirror",
+          "uv": [
+            0,
+            0,
+            10.399999999999999,
+            0.2
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "waterbucket_liminal_test",
+  "version": "1.0.0",
+  "name": "Waterbucket Liminal Game Tests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "dev.waterbucket.liminal.server.ExpeditionGameTest",
+      "dev.waterbucket.liminal.server.FoundryWorldGameTest",
+      "dev.waterbucket.liminal.foundation.FoundationGameTest"
+    ],
+    "fabric-client-gametest": [
+      "dev.waterbucket.liminal.client.ExpeditionClientTest"
+    ]
+  },
+  "depends": {
+    "fabric-gametest-api-v1": "*",
+    "waterbucket_liminal": "*"
+  },
+  "mixins": [
+    "waterbucket_liminal_office_test.mixins.json",
+    {
+      "config": "waterbucket_liminal_test.mixins.json",
+      "environment": "server"
+    }
+  ]
+}
